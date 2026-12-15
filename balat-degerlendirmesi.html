@@ -4,34 +4,18 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Balat değerlendirmesi · Gezi Defteri</title>
-<meta name="description" content="Tarihi yerleri fotoğraflarla tanıtan bir gezi defteri">
-<!-- Yazı tipleri (Google Fonts) -->
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Caveat:wght@600&family=Newsreader:ital,wght@0,400;0,500;1,400;1,500&family=Plus+Jakarta+Sans:wght@400;500&display=swap">
-<!-- Sekmedeki küçük ikon -->
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 48 48'%3E%3Cpath d='M32 9.6 A17 17 0 1 0 41 25 H31' fill='none' stroke='%23e3a857' stroke-width='4.6' stroke-linecap='round' stroke-dasharray='0.1 5.6'/%3E%3Ccircle cx='32' cy='9.6' r='3.4' fill='%23e3a857'/%3E%3Cpath d='M26.5 26.5 c-4-4.6-6-7.3-6-10.1 a6 6 0 0 1 12 0 c0 2.8-2 5.5-6 10.1z' fill='%23e3a857'/%3E%3Ccircle cx='26.5' cy='16.4' r='2.2' fill='%23161513'/%3E%3C/svg%3E">
-<!-- Bütün sayfaların ortak stil dosyası -->
+<link rel="icon" href="img/ikon.svg">
 <link rel="stylesheet" href="style.css">
 </head>
 <body>
 
-<!-- Üst çubuk: solda logo ve proje adı, sağda bölge menüsü -->
 <header class="topbar">
   <div class="topbar-in wrap">
-    <a class="brand" href="index.html">
-      <svg class="logo" viewBox="0 0 48 48" aria-hidden="true">
-        <path d="M32 9.6 A17 17 0 1 0 41 25 H31" fill="none" stroke="currentColor" stroke-width="4" stroke-linecap="round" stroke-dasharray="0.1 5.6"/>
-        <circle cx="32" cy="9.6" r="3.2" fill="currentColor"/>
-        <path d="M26.5 26.5 c-4-4.6-6-7.3-6-10.1 a6 6 0 0 1 12 0 c0 2.8-2 5.5-6 10.1z" fill="currentColor"/>
-        <circle cx="26.5" cy="16.4" r="2.2" fill="#161513"/>
-      </svg>
-      <span>Gezi Defteri</span>
-    </a>
-    <!-- Menü: bölgenin üstüne gelince yerler açılır (style.css'teki :hover kuralı) -->
-    <nav class="nav" aria-label="Bölgeler">
+    <a class="brand" href="index.html"><img class="logo" src="img/logo.svg" alt=""><span>Gezi Defteri</span></a>
+    <nav class="nav">
     <div class="nav-item here">
-      <button class="nav-btn" type="button">Balat</button>
+      <button class="nav-btn">Balat</button>
       <div class="drop">
         <a href="demir-kilise.html"><b>Demir Kilise</b><small>Sveti Stefan Bulgar Kilisesi</small></a>
         <a href="balat-sokaklari.html"><b>Balat sokakları</b><small>Cumbalı evler, merdivenler, kafeler</small></a>
@@ -39,7 +23,7 @@
       </div>
     </div>
     <div class="nav-item">
-      <button class="nav-btn" type="button">Fener</button>
+      <button class="nav-btn">Fener</button>
       <div class="drop">
         <a href="fener-rum-lisesi.html"><b>Fener Rum Lisesi</b><small>Kırmızı Mektep</small></a>
         <a href="marasli-rum-ilkokulu.html"><b>Maraşlı Rum İlkokulu</b><small>Gece aydınlatılan neoklasik okul binası</small></a>
@@ -51,25 +35,24 @@
 </header>
 
 <main>
-  <!-- Arkada sabit duran büyük fotoğraf -->
+
   <div class="scene-bg"><img src="img/l/sokak-01.jpg" alt="Cumbalı evler"></div>
 
   <div class="scene">
-    <header class="scene-title wrap">
+    <div class="scene-title wrap">
       <span>Balat · Gezinin sonunda, Balat üzerine</span>
       <h1>Balat değerlendirmesi</h1>
-    </header>
+    </div>
 
-    <!-- Satırlar: solda fotoğraflar, ortada yazı, sağda fotoğraflar -->
     <div class="scene-body wrap">
     <div class="row">
       <div class="frames left">
         <a class="frame" id="g-dini-06" href="#f-dini-06"><img src="img/t/dini-06.jpg" width="675" height="900" alt="İbranice kitabeli kapı" loading="lazy"><span>İbranice kitabeli kapı</span></a>
       </div>
-      <article class="panel">
+      <div class="panel">
         <h2>Değerlendirme</h2>
         <p>Balat'a adım attığımda ilk dikkatimi çeken şey, semtin mimari yapısının pek çok kültürden etkilenmiş olmasıydı. Aynı bölge içinde, birbirine yürüme mesafesindeki sokaklarda hem bir camiye hem bir kiliseye hatta bir sinagoga denk gelebilmek bu çeşitliliğe örnek olarak verilebilir. İbadethanelerin yanı sıra konut mimarisinde de Osmanlı, Rum, Yahudi ve Ermeni yaşam tarzlarının izleri taşınıyor; bir sokakta cumbalı ahşap ve kâgir evlerin sıralandığı cepheleri görürken, hemen yan sokakta kesme taş işçiliğine, kemerli girişlere ve farklı dillerdeki kapı üstü kitabelerine rastlamak mümkündü. Her kültürün kendi dokunuşunu bıraktığı bu yapıların iç içe geçmiş olması, Balat sokaklarında yürürken her köşe başında farklı bir atmosferle karşılaşmamı sağladı.</p>
-      </article>
+      </div>
       <div class="frames right">
         <a class="frame" id="g-sokak-05" href="#f-sokak-05"><img src="img/t/sokak-05.jpg" width="675" height="900" alt="Konakların arası" loading="lazy"><span>Konakların arası</span></a>
       </div>
@@ -79,9 +62,9 @@
       <div class="frames left">
         <a class="frame" id="g-sokak-13" href="#f-sokak-13"><img src="img/t/sokak-13.jpg" width="675" height="900" alt="Yeşil dükkan" loading="lazy"><span>Yeşil dükkan</span></a>
       </div>
-      <article class="panel">
+      <div class="panel">
         <p>Tarihi dokunun benim için en etkileyici yanı ise geçmişte donup kalmamış, aksine bugün hâlâ nefes alıyor olmasıydı. Yüzyılı aşkın geçmişiyle ayakta duran Demir Kilise'den mahalle aralarındaki eski konaklara kadar pek çok yapı, sadece uzaktan seyredilen birer hatıra değil, gündelik yaşamın aktif bir parçası olarak varlığını sürdürüyor. Tarihi evlerin alt katlarında hizmet vermeye devam eden mahalle dükkânları, akşamları pencerelerinden sıcak ışık sızan üst katlar ve parke taşlı yokuşlarda süren günlük hareketlilik, geçmişle bugünü aynı sokakta buluşturuyor. Balat'ta yürürken tarihin yalnızca eski duvarlarda kalmadığını, insanların yaşamıyla birlikte hâlâ ayakta durduğunu doğrudan hissedebiliyorsunuz.</p>
-      </article>
+      </div>
       <div class="frames right">
         <a class="frame" id="g-sokak-16" href="#f-sokak-16"><img src="img/t/sokak-16.jpg" width="900" height="675" alt="Eski minibüs" loading="lazy"><span>Eski minibüs</span></a>
       </div>
@@ -91,9 +74,9 @@
       <div class="frames left">
         <a class="frame" id="g-sokak-14" href="#f-sokak-14"><img src="img/t/sokak-14.jpg" width="675" height="900" alt="Renkli camlı kapı" loading="lazy"><span>Renkli camlı kapı</span></a>
       </div>
-      <article class="panel">
+      <div class="panel">
         <p>Bütün bu tarihsel birikimin üzerine Balat sokaklarının kendine özgü estetiği de gezinin görsel açıdan en tatmin edici yanıydı. Pembe, sarı, mavi ve yeşil tonlarındaki cumbalı evlerin yan yana dizildiği parke taşlı dar sokaklar; balkonlardan sarkan saksılar, vitray camlı kapılar ve kimi rengârenk boyanmış kimi sarmaşıklarla çevrili merdivenlerle kendiliğinden bir tablo gibi görünüyordu. İki duvarın arasından süzülen dar sokak aralıkları ve ucunda Haliç'in göründüğü dik yokuşlar, fotoğraf çekerken her adımda farklı bir derinlik ve perspektif sunuyordu. Akşam çöküp köşe başındaki kafelerin ip lambaları yandığında ve sokak lambalarının ışığı ıslak parke taşlarına vurduğunda ise semtin estetiği bambaşka bir tona büründü; gündüzün renkli uyumu yerini sıcak ve dingin bir gece atmosferine bıraktı.</p>
-      </article>
+      </div>
       <div class="frames right">
         <a class="frame" id="g-sokak-04" href="#f-sokak-04"><img src="img/t/sokak-04.jpg" width="675" height="900" alt="Yokuştan aşağı" loading="lazy"><span>Yokuştan aşağı</span></a>
         <a class="frame" id="g-sokak-18" href="#f-sokak-18"><img src="img/t/sokak-18.jpg" width="900" height="675" alt="Kanatlı duvar" loading="lazy"><span>Kanatlı duvar</span></a>
@@ -101,9 +84,8 @@
     </div>
     </div>
 
-    <!-- Diğer yerlere bağlantılar -->
     <div class="scene-more">
-      <div class="wrap scene-more-in">
+      <div class="scene-more-in wrap">
         <span>Diğer yerler</span>
         <nav>
         <a class="chip" href="demir-kilise.html">Demir Kilise</a>
@@ -117,128 +99,123 @@
   </div>
 </main>
 
-<!-- ==========================================================
-     Büyük görünümler: her fotoğraf için bir tane, normalde gizli.
-     Önceki / Sonraki bağlantıları bir öncekine ya da sonrakine gider,
-     Kapat bağlantısı sayfadaki küçük fotoğrafa geri döner.
-     ========================================================== -->
 <div class="lb" id="f-dini-06">
   <div class="lb-stage">
-    <a class="lb-out" href="#g-dini-06" aria-label="Kapat"></a>
+    <a class="lb-out" href="#g-dini-06"></a>
     <img src="img/l/dini-06.jpg" alt="İbranice kitabeli kapı" loading="lazy">
   </div>
-  <aside class="lb-side">
-    <div class="lb-top"><a class="icon-btn ghost" href="#g-dini-06" aria-label="Kapat"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"><path d="M18 6 6 18M6 6l12 12"/></svg></a></div>
+  <div class="lb-side">
+    <div class="lb-top"><a class="icon-btn ghost" href="#g-dini-06"><img src="img/kapat.svg" alt="Kapat"></a></div>
     <h2>İbranice kitabeli kapı</h2>
     <p>Üstünde İbranice kitabe olan kemerli bir kapı. Balat, yüzyıllar boyunca İstanbul Yahudilerinin yaşadığı mahallelerden biriydi.</p>
     <div class="lb-cat">Balat değerlendirmesi</div>
     <div class="lb-ctrl">
-      <a class="icon-btn" href="#f-sokak-18"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="m15 18-6-6 6-6"/></svg> Önceki</a>
-      <a class="icon-btn" href="#f-sokak-05">Sonraki <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="m9 18 6-6-6-6"/></svg></a>
+      <a class="icon-btn" href="#f-sokak-18"><img src="img/onceki.svg" alt=""> Önceki</a>
+      <a class="icon-btn" href="#f-sokak-05">Sonraki <img src="img/sonraki.svg" alt=""></a>
     </div>
-  </aside>
+  </div>
 </div>
 
 <div class="lb" id="f-sokak-05">
   <div class="lb-stage">
-    <a class="lb-out" href="#g-sokak-05" aria-label="Kapat"></a>
+    <a class="lb-out" href="#g-sokak-05"></a>
     <img src="img/l/sokak-05.jpg" alt="Konakların arası" loading="lazy">
   </div>
-  <aside class="lb-side">
-    <div class="lb-top"><a class="icon-btn ghost" href="#g-sokak-05" aria-label="Kapat"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"><path d="M18 6 6 18M6 6l12 12"/></svg></a></div>
+  <div class="lb-side">
+    <div class="lb-top"><a class="icon-btn ghost" href="#g-sokak-05"><img src="img/kapat.svg" alt="Kapat"></a></div>
     <h2>Konakların arası</h2>
     <p>Sağda gece aydınlatılan bir konak, solda saksılar ve balkonlar.</p>
     <div class="lb-cat">Balat değerlendirmesi</div>
     <div class="lb-ctrl">
-      <a class="icon-btn" href="#f-dini-06"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="m15 18-6-6 6-6"/></svg> Önceki</a>
-      <a class="icon-btn" href="#f-sokak-13">Sonraki <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="m9 18 6-6-6-6"/></svg></a>
+      <a class="icon-btn" href="#f-dini-06"><img src="img/onceki.svg" alt=""> Önceki</a>
+      <a class="icon-btn" href="#f-sokak-13">Sonraki <img src="img/sonraki.svg" alt=""></a>
     </div>
-  </aside>
+  </div>
 </div>
 
 <div class="lb" id="f-sokak-13">
   <div class="lb-stage">
-    <a class="lb-out" href="#g-sokak-13" aria-label="Kapat"></a>
+    <a class="lb-out" href="#g-sokak-13"></a>
     <img src="img/l/sokak-13.jpg" alt="Yeşil dükkan" loading="lazy">
   </div>
-  <aside class="lb-side">
-    <div class="lb-top"><a class="icon-btn ghost" href="#g-sokak-13" aria-label="Kapat"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"><path d="M18 6 6 18M6 6l12 12"/></svg></a></div>
+  <div class="lb-side">
+    <div class="lb-top"><a class="icon-btn ghost" href="#g-sokak-13"><img src="img/kapat.svg" alt="Kapat"></a></div>
     <h2>Yeşil dükkan</h2>
     <p>Kemerli vitrinleriyle yeşil cepheli bir dükkan, gece.</p>
     <div class="lb-cat">Balat değerlendirmesi</div>
     <div class="lb-ctrl">
-      <a class="icon-btn" href="#f-sokak-05"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="m15 18-6-6 6-6"/></svg> Önceki</a>
-      <a class="icon-btn" href="#f-sokak-16">Sonraki <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="m9 18 6-6-6-6"/></svg></a>
+      <a class="icon-btn" href="#f-sokak-05"><img src="img/onceki.svg" alt=""> Önceki</a>
+      <a class="icon-btn" href="#f-sokak-16">Sonraki <img src="img/sonraki.svg" alt=""></a>
     </div>
-  </aside>
+  </div>
 </div>
 
 <div class="lb" id="f-sokak-16">
   <div class="lb-stage">
-    <a class="lb-out" href="#g-sokak-16" aria-label="Kapat"></a>
+    <a class="lb-out" href="#g-sokak-16"></a>
     <img src="img/l/sokak-16.jpg" alt="Eski minibüs" loading="lazy">
   </div>
-  <aside class="lb-side">
-    <div class="lb-top"><a class="icon-btn ghost" href="#g-sokak-16" aria-label="Kapat"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"><path d="M18 6 6 18M6 6l12 12"/></svg></a></div>
+  <div class="lb-side">
+    <div class="lb-top"><a class="icon-btn ghost" href="#g-sokak-16"><img src="img/kapat.svg" alt="Kapat"></a></div>
     <h2>Eski minibüs</h2>
     <p>Yeşil ışıklı bir dükkanın önünde park etmiş eski bir minibüs.</p>
     <div class="lb-cat">Balat değerlendirmesi</div>
     <div class="lb-ctrl">
-      <a class="icon-btn" href="#f-sokak-13"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="m15 18-6-6 6-6"/></svg> Önceki</a>
-      <a class="icon-btn" href="#f-sokak-14">Sonraki <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="m9 18 6-6-6-6"/></svg></a>
+      <a class="icon-btn" href="#f-sokak-13"><img src="img/onceki.svg" alt=""> Önceki</a>
+      <a class="icon-btn" href="#f-sokak-14">Sonraki <img src="img/sonraki.svg" alt=""></a>
     </div>
-  </aside>
+  </div>
 </div>
 
 <div class="lb" id="f-sokak-14">
   <div class="lb-stage">
-    <a class="lb-out" href="#g-sokak-14" aria-label="Kapat"></a>
+    <a class="lb-out" href="#g-sokak-14"></a>
     <img src="img/l/sokak-14.jpg" alt="Renkli camlı kapı" loading="lazy">
   </div>
-  <aside class="lb-side">
-    <div class="lb-top"><a class="icon-btn ghost" href="#g-sokak-14" aria-label="Kapat"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"><path d="M18 6 6 18M6 6l12 12"/></svg></a></div>
+  <div class="lb-side">
+    <div class="lb-top"><a class="icon-btn ghost" href="#g-sokak-14"><img src="img/kapat.svg" alt="Kapat"></a></div>
     <h2>Renkli camlı kapı</h2>
     <p>Hotel Troya'nın vitray camlı kapısı.</p>
     <div class="lb-cat">Balat değerlendirmesi</div>
     <div class="lb-ctrl">
-      <a class="icon-btn" href="#f-sokak-16"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="m15 18-6-6 6-6"/></svg> Önceki</a>
-      <a class="icon-btn" href="#f-sokak-04">Sonraki <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="m9 18 6-6-6-6"/></svg></a>
+      <a class="icon-btn" href="#f-sokak-16"><img src="img/onceki.svg" alt=""> Önceki</a>
+      <a class="icon-btn" href="#f-sokak-04">Sonraki <img src="img/sonraki.svg" alt=""></a>
     </div>
-  </aside>
+  </div>
 </div>
 
 <div class="lb" id="f-sokak-04">
   <div class="lb-stage">
-    <a class="lb-out" href="#g-sokak-04" aria-label="Kapat"></a>
+    <a class="lb-out" href="#g-sokak-04"></a>
     <img src="img/l/sokak-04.jpg" alt="Yokuştan aşağı" loading="lazy">
   </div>
-  <aside class="lb-side">
-    <div class="lb-top"><a class="icon-btn ghost" href="#g-sokak-04" aria-label="Kapat"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"><path d="M18 6 6 18M6 6l12 12"/></svg></a></div>
+  <div class="lb-side">
+    <div class="lb-top"><a class="icon-btn ghost" href="#g-sokak-04"><img src="img/kapat.svg" alt="Kapat"></a></div>
     <h2>Yokuştan aşağı</h2>
     <p>İki kişi aşağı iniyor, sokağı tek bir lamba aydınlatıyor.</p>
     <div class="lb-cat">Balat değerlendirmesi</div>
     <div class="lb-ctrl">
-      <a class="icon-btn" href="#f-sokak-14"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="m15 18-6-6 6-6"/></svg> Önceki</a>
-      <a class="icon-btn" href="#f-sokak-18">Sonraki <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="m9 18 6-6-6-6"/></svg></a>
+      <a class="icon-btn" href="#f-sokak-14"><img src="img/onceki.svg" alt=""> Önceki</a>
+      <a class="icon-btn" href="#f-sokak-18">Sonraki <img src="img/sonraki.svg" alt=""></a>
     </div>
-  </aside>
+  </div>
 </div>
 
 <div class="lb" id="f-sokak-18">
   <div class="lb-stage">
-    <a class="lb-out" href="#g-sokak-18" aria-label="Kapat"></a>
+    <a class="lb-out" href="#g-sokak-18"></a>
     <img src="img/l/sokak-18.jpg" alt="Kanatlı duvar" loading="lazy">
   </div>
-  <aside class="lb-side">
-    <div class="lb-top"><a class="icon-btn ghost" href="#g-sokak-18" aria-label="Kapat"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"><path d="M18 6 6 18M6 6l12 12"/></svg></a></div>
+  <div class="lb-side">
+    <div class="lb-top"><a class="icon-btn ghost" href="#g-sokak-18"><img src="img/kapat.svg" alt="Kapat"></a></div>
     <h2>Kanatlı duvar</h2>
     <p>Yarım kalmış bir yapının önünde renkli bir branda, tahta perdede kanat resmi.</p>
     <div class="lb-cat">Balat değerlendirmesi</div>
     <div class="lb-ctrl">
-      <a class="icon-btn" href="#f-sokak-04"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="m15 18-6-6 6-6"/></svg> Önceki</a>
-      <a class="icon-btn" href="#f-dini-06">Sonraki <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="m9 18 6-6-6-6"/></svg></a>
+      <a class="icon-btn" href="#f-sokak-04"><img src="img/onceki.svg" alt=""> Önceki</a>
+      <a class="icon-btn" href="#f-dini-06">Sonraki <img src="img/sonraki.svg" alt=""></a>
     </div>
-  </aside>
+  </div>
 </div>
 
 </body>
