@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Fener Rum Lisesi · Gezi Defteri</title>
+<meta name="description" content="Tarihi yerleri fotoğraflarla tanıtan bir gezi defteri">
+<!-- Yazı tipleri (Google Fonts) -->
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Caveat:wght@600&family=Newsreader:ital,wght@0,400;0,500;1,400;1,500&family=Plus+Jakarta+Sans:wght@400;500&display=swap">
+<!-- Sekmedeki küçük ikon -->
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 48 48'%3E%3Cpath d='M32 9.6 A17 17 0 1 0 41 25 H31' fill='none' stroke='%23e3a857' stroke-width='4.6' stroke-linecap='round' stroke-dasharray='0.1 5.6'/%3E%3Ccircle cx='32' cy='9.6' r='3.4' fill='%23e3a857'/%3E%3Cpath d='M26.5 26.5 c-4-4.6-6-7.3-6-10.1 a6 6 0 0 1 12 0 c0 2.8-2 5.5-6 10.1z' fill='%23e3a857'/%3E%3Ccircle cx='26.5' cy='16.4' r='2.2' fill='%23161513'/%3E%3C/svg%3E">
+<!-- Bütün sayfaların ortak stil dosyası -->
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- Üst çubuk: solda logo ve proje adı, sağda bölge menüsü -->
+<header class="topbar">
+  <div class="topbar-in wrap">
+    <a class="brand" href="index.html">
+      <svg class="logo" viewBox="0 0 48 48" aria-hidden="true">
+        <path d="M32 9.6 A17 17 0 1 0 41 25 H31" fill="none" stroke="currentColor" stroke-width="4" stroke-linecap="round" stroke-dasharray="0.1 5.6"/>
+        <circle cx="32" cy="9.6" r="3.2" fill="currentColor"/>
+        <path d="M26.5 26.5 c-4-4.6-6-7.3-6-10.1 a6 6 0 0 1 12 0 c0 2.8-2 5.5-6 10.1z" fill="currentColor"/>
+        <circle cx="26.5" cy="16.4" r="2.2" fill="#161513"/>
+      </svg>
+      <span>Gezi Defteri</span>
+    </a>
+    <!-- Menü: bölgenin üstüne gelince yerler açılır (style.css'teki :hover kuralı) -->
+    <nav class="nav" aria-label="Bölgeler">
+    <div class="nav-item">
+      <button class="nav-btn" type="button">Balat</button>
+      <div class="drop">
+        <a href="demir-kilise.html"><b>Demir Kilise</b><small>Sveti Stefan Bulgar Kilisesi</small></a>
+        <a href="balat-sokaklari.html"><b>Balat sokakları</b><small>Cumbalı evler, merdivenler, kafeler</small></a>
+        <a href="balat-degerlendirmesi.html"><b>Balat değerlendirmesi</b><small>Gezinin sonunda, Balat üzerine</small></a>
+      </div>
+    </div>
+    <div class="nav-item here">
+      <button class="nav-btn" type="button">Fener</button>
+      <div class="drop">
+        <a href="fener-rum-lisesi.html" class="here"><b>Fener Rum Lisesi</b><small>Kırmızı Mektep</small></a>
+        <a href="marasli-rum-ilkokulu.html"><b>Maraşlı Rum İlkokulu</b><small>Gece aydınlatılan neoklasik okul binası</small></a>
+        <a href="fener-degerlendirmesi.html"><b>Fener değerlendirmesi</b><small>Gezinin sonunda, Fener üzerine</small></a>
+      </div>
+    </div>
+    </nav>
+  </div>
+</header>
+
+<main>
+  <!-- Arkada sabit duran büyük fotoğraf -->
+  <div class="scene-bg"><img src="img/l/tarihi-01.jpg" alt="Kırmızı Mektep"></div>
+
+  <div class="scene">
+    <header class="scene-title wrap">
+      <span>Fener · Kırmızı Mektep</span>
+      <h1>Fener Rum Lisesi</h1>
+    </header>
+
+    <!-- Satırlar: solda fotoğraflar, ortada yazı, sağda fotoğraflar -->
+    <div class="scene-body wrap">
+    <div class="row">
+      <div class="frames left">
+        <a class="frame" id="g-tarihi-02" href="#f-tarihi-02"><img src="img/t/tarihi-02.jpg" width="900" height="675" alt="Kubbe ve minare" loading="lazy"><span>Kubbe ve minare</span></a>
+      </div>
+      <article class="panel">
+        <dl class="facts">
+          <div><dt>Kuruluş</dt><dd>1454 kabul edilir</dd></div>
+          <div><dt>Bugünkü bina</dt><dd>1881–1883</dd></div>
+          <div><dt>Mimar</dt><dd>Konstantinos Dimadis</dd></div>
+          <div><dt>Yer</dt><dd>Fener, Haliç'e bakan yamaç</dd></div>
+        </dl>
+        <p>Okulun kökeni 1454'e, İstanbul'un fethinden hemen sonraki yıllara dayandırılır. Rumca adı Megali tou Genous Scholi, yani Milletin Büyük Okulu. Yüzyıllar boyunca Rum cemaatinin en önemli eğitim kurumlarından biri oldu.</p>
+      </article>
+      <div class="frames right">
+        <a class="frame" id="g-tarihi-03" href="#f-tarihi-03"><img src="img/t/tarihi-03.jpg" width="711" height="900" alt="Sokak arasından" loading="lazy"><span>Sokak arasından</span></a>
+      </div>
+    </div>
+
+    <div class="row">
+      <div class="frames left solo">
+        <a class="frame" id="g-tarihi-04" href="#f-tarihi-04"><img src="img/t/tarihi-04.jpg" width="630" height="900" alt="Tuğla cephe" loading="lazy"><span>Tuğla cephe</span></a>
+      </div>
+      <article class="panel">
+        <p>Bugünkü bina 1881 ile 1883 arasında mimar Konstantinos Dimadis'in tasarımıyla yapıldı. Kırmızı tuğla cephesi ve kubbeli kulesi yüzünden mahallede Kırmızı Mektep diye anılıyor. Yamacın tepesinde durduğu için Haliç'in pek çok yerinden görünüyor.</p>
+      </article>
+    </div>
+
+    <div class="row">
+      <article class="panel">
+        <p>Okul bugün de Rum azınlık okulu olarak eğitime devam ediyor, ama öğrenci sayısı eskisiyle kıyaslanmayacak kadar az.</p>
+      </article>
+      <div class="frames right solo">
+        <a class="frame" id="g-tarihi-05" href="#f-tarihi-05"><img src="img/t/tarihi-05.jpg" width="675" height="900" alt="Ana cephe" loading="lazy"><span>Ana cephe</span></a>
+      </div>
+    </div>
+    </div>
+
+    <!-- Diğer yerlere bağlantılar -->
+    <div class="scene-more">
+      <div class="wrap scene-more-in">
+        <span>Diğer yerler</span>
+        <nav>
+        <a class="chip" href="demir-kilise.html">Demir Kilise</a>
+        <a class="chip" href="balat-sokaklari.html">Balat sokakları</a>
+        <a class="chip" href="balat-degerlendirmesi.html">Balat değerlendirmesi</a>
+        <a class="chip" href="marasli-rum-ilkokulu.html">Maraşlı Rum İlkokulu</a>
+        <a class="chip" href="fener-degerlendirmesi.html">Fener değerlendirmesi</a>
+        </nav>
+      </div>
+    </div>
+  </div>
+</main>
+
+<!-- ==========================================================
+     Büyük görünümler: her fotoğraf için bir tane, normalde gizli.
+     Önceki / Sonraki bağlantıları bir öncekine ya da sonrakine gider,
+     Kapat bağlantısı sayfadaki küçük fotoğrafa geri döner.
+     ========================================================== -->
+<div class="lb" id="f-tarihi-02">
+  <div class="lb-stage">
+    <a class="lb-out" href="#g-tarihi-02" aria-label="Kapat"></a>
+    <img src="img/l/tarihi-02.jpg" alt="Kubbe ve minare" loading="lazy">
+  </div>
+  <aside class="lb-side">
+    <div class="lb-top"><a class="icon-btn ghost" href="#g-tarihi-02" aria-label="Kapat"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"><path d="M18 6 6 18M6 6l12 12"/></svg></a></div>
+    <h2>Kubbe ve minare</h2>
+    <p>Fener Rum Lisesi'nin kubbeli kulesi ve hemen yanında bir caminin minaresi, aynı karede.</p>
+    <div class="lb-cat">Fener Rum Lisesi</div>
+    <div class="lb-ctrl">
+      <a class="icon-btn" href="#f-tarihi-05"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="m15 18-6-6 6-6"/></svg> Önceki</a>
+      <a class="icon-btn" href="#f-tarihi-03">Sonraki <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="m9 18 6-6-6-6"/></svg></a>
+    </div>
+  </aside>
+</div>
+
+<div class="lb" id="f-tarihi-03">
+  <div class="lb-stage">
+    <a class="lb-out" href="#g-tarihi-03" aria-label="Kapat"></a>
+    <img src="img/l/tarihi-03.jpg" alt="Sokak arasından" loading="lazy">
+  </div>
+  <aside class="lb-side">
+    <div class="lb-top"><a class="icon-btn ghost" href="#g-tarihi-03" aria-label="Kapat"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"><path d="M18 6 6 18M6 6l12 12"/></svg></a></div>
+    <h2>Sokak arasından</h2>
+    <p>Okulun kubbesi, ağaçların ve apartmanların arasından görünüyor.</p>
+    <div class="lb-cat">Fener Rum Lisesi</div>
+    <div class="lb-ctrl">
+      <a class="icon-btn" href="#f-tarihi-02"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="m15 18-6-6 6-6"/></svg> Önceki</a>
+      <a class="icon-btn" href="#f-tarihi-04">Sonraki <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="m9 18 6-6-6-6"/></svg></a>
+    </div>
+  </aside>
+</div>
+
+<div class="lb" id="f-tarihi-04">
+  <div class="lb-stage">
+    <a class="lb-out" href="#g-tarihi-04" aria-label="Kapat"></a>
+    <img src="img/l/tarihi-04.jpg" alt="Tuğla cephe" loading="lazy">
+  </div>
+  <aside class="lb-side">
+    <div class="lb-top"><a class="icon-btn ghost" href="#g-tarihi-04" aria-label="Kapat"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"><path d="M18 6 6 18M6 6l12 12"/></svg></a></div>
+    <h2>Tuğla cephe</h2>
+    <p>Kırmızı tuğla ve taş süslemeler, yokuşun altından bakınca.</p>
+    <div class="lb-cat">Fener Rum Lisesi</div>
+    <div class="lb-ctrl">
+      <a class="icon-btn" href="#f-tarihi-03"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="m15 18-6-6 6-6"/></svg> Önceki</a>
+      <a class="icon-btn" href="#f-tarihi-05">Sonraki <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="m9 18 6-6-6-6"/></svg></a>
+    </div>
+  </aside>
+</div>
+
+<div class="lb" id="f-tarihi-05">
+  <div class="lb-stage">
+    <a class="lb-out" href="#g-tarihi-05" aria-label="Kapat"></a>
+    <img src="img/l/tarihi-05.jpg" alt="Ana cephe" loading="lazy">
+  </div>
+  <aside class="lb-side">
+    <div class="lb-top"><a class="icon-btn ghost" href="#g-tarihi-05" aria-label="Kapat"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"><path d="M18 6 6 18M6 6l12 12"/></svg></a></div>
+    <h2>Ana cephe</h2>
+    <p>Fener Rum Lisesi'nin ana cephesi, kapalı bir havada.</p>
+    <div class="lb-cat">Fener Rum Lisesi</div>
+    <div class="lb-ctrl">
+      <a class="icon-btn" href="#f-tarihi-04"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="m15 18-6-6 6-6"/></svg> Önceki</a>
+      <a class="icon-btn" href="#f-tarihi-02">Sonraki <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="m9 18 6-6-6-6"/></svg></a>
+    </div>
+  </aside>
+</div>
+
+</body>
+</html>
